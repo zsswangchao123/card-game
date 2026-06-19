@@ -1,0 +1,70 @@
+{
+  "floors": [
+    {
+      "id": "floor_01",
+      "name": "雾门初入",
+      "choices": [
+        { "id": "mist_gate", "name": "雾门", "type": "combat", "enemy_id": "bamboo_spirit", "description": "竹影摇雾，适合暖手。" },
+        { "id": "ink_bridge", "name": "墨桥", "type": "combat", "enemy_id": "ink_fox", "description": "墨狐伏桥，奖励相同但节奏更急。" }
+      ]
+    },
+    {
+      "id": "floor_02",
+      "name": "山径分岔",
+      "choices": [
+        { "id": "fallen_bamboo", "name": "倒竹径", "type": "combat", "enemy_id": "bamboo_spirit", "description": "稳妥战斗，赚取金币。" },
+        { "id": "ancient_tablet", "name": "古碑", "type": "event", "description": "有风险的机缘选择。" }
+      ]
+    },
+    {
+      "id": "floor_03",
+      "name": "秘境腰眼",
+      "choices": [
+        { "id": "ink_bridge_deep", "name": "深墨桥", "type": "combat", "enemy_id": "ink_fox", "description": "继续磨炼牌组。" },
+        { "id": "spring_early", "name": "小灵泉", "type": "rest", "description": "回复、升级或删牌。" },
+        { "id": "jade_market_early", "name": "路边玉摊", "type": "shop", "description": "提前花金币调整构筑。" }
+      ]
+    },
+    {
+      "id": "floor_04",
+      "name": "剑堂外殿",
+      "choices": [
+        { "id": "sword_hall", "name": "剑堂", "type": "elite", "enemy_id": "sword_puppet", "description": "精英战，胜利可获法宝。" },
+        { "id": "quiet_tablet", "name": "静碑", "type": "event", "description": "避开精英，寻找机缘。" }
+      ]
+    },
+    {
+      "id": "floor_05",
+      "name": "中段调息",
+      "choices": [
+        { "id": "spring", "name": "灵泉", "type": "rest", "description": "整理牌组，准备后半段。" },
+        { "id": "jade_market", "name": "玉市", "type": "shop", "description": "购买卡牌、法宝或忘诀。" }
+      ]
+    },
+    {
+      "id": "floor_06",
+      "name": "雷云之前",
+      "choices": [
+        { "id": "storm_path", "name": "雷云径", "type": "combat", "enemy_id": "ink_fox", "description": "最后一次战斗奖励。" },
+        { "id": "last_tablet", "name": "残碑", "type": "event", "description": "临战前的取舍。" },
+        { "id": "final_spring", "name": "末泉", "type": "rest", "description": "保守调息。" }
+      ]
+    },
+    {
+      "id": "floor_07",
+      "name": "天坛雷劫",
+      "choices": [
+        { "id": "sky_altar", "name": "天坛", "type": "boss", "enemy_id": "tribulation_avatar", "description": "面对雷劫化身，完成试炼。" }
+      ]
+    }
+  ],
+  "nodes": [
+    { "id": "mist_gate", "name": "雾门", "type": "combat", "enemy_id": "bamboo_spirit" },
+    { "id": "ink_bridge", "name": "墨桥", "type": "combat", "enemy_id": "ink_fox" },
+    { "id": "ancient_tablet", "name": "古碑", "type": "event" },
+    { "id": "sword_hall", "name": "剑堂", "type": "elite", "enemy_id": "sword_puppet" },
+    { "id": "spring", "name": "灵泉", "type": "rest" },
+    { "id": "jade_market", "name": "玉市", "type": "shop" },
+    { "id": "sky_altar", "name": "天坛", "type": "boss", "enemy_id": "tribulation_avatar" }
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "mist_jade",
+    "name": "雾隐玉佩",
+    "rarity": "common",
+    "description": "每场战斗开始时获得 4 点护体。",
+    "effects": [
+      { "trigger": "combat_start", "type": "block", "amount": 4 }
+    ]
+  },
+  {
+    "id": "sword_seal",
+    "name": "剑魄印",
+    "rarity": "common",
+    "description": "每场战斗首次打出攻击牌时额外造成 3 点伤害。",
+    "effects": [
+      { "trigger": "first_attack", "type": "damage", "amount": 3 }
+    ]
+  },
+  {
+    "id": "spring_gourd",
+    "name": "灵泉葫芦",
+    "rarity": "uncommon",
+    "description": "休息时额外回复 8 点生命。",
+    "effects": [
+      { "trigger": "rest_heal_bonus", "type": "heal", "amount": 8 }
+    ]
+  },
+  {
+    "id": "ember_lotus",
+    "name": "余烬莲",
+    "rarity": "rare",
+    "description": "战斗胜利后回复 5 点生命。",
+    "effects": [
+      { "trigger": "combat_win", "type": "heal", "amount": 5 }
+    ]
+  }
+]

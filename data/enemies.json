@@ -1,0 +1,42 @@
+[
+  {
+    "id": "bamboo_spirit",
+    "name": "竹林精怪",
+    "max_hp": 34,
+    "intents": [
+      { "text": "挥枝 7", "attack": 7, "block": 0 },
+      { "text": "扎根 +6 护体", "attack": 0, "block": 6, "apply_self_status": { "strength": 1 } },
+      { "text": "连刺 10", "attack": 10, "block": 0 }
+    ]
+  },
+  {
+    "id": "ink_fox",
+    "name": "墨狐",
+    "max_hp": 42,
+    "intents": [
+      { "text": "狐火 8", "attack": 8, "block": 0, "apply_player_status": { "weak": 1 } },
+      { "text": "幻影 +8 护体", "attack": 0, "block": 8 },
+      { "text": "扑咬 12", "attack": 12, "block": 0 }
+    ]
+  },
+  {
+    "id": "sword_puppet",
+    "name": "剑傀",
+    "max_hp": 58,
+    "intents": [
+      { "text": "试剑 11", "attack": 11, "block": 0 },
+      { "text": "格挡 +10 护体", "attack": 0, "block": 10, "apply_self_status": { "strength": 1 } },
+      { "text": "破阵 15", "attack": 15, "block": 0 }
+    ]
+  },
+  {
+    "id": "tribulation_avatar",
+    "name": "雷劫化身",
+    "max_hp": 86,
+    "intents": [
+      { "text": "天雷 14", "attack": 14, "block": 0, "apply_player_status": { "vulnerable": 1 } },
+      { "text": "云障 +12 护体", "attack": 0, "block": 12 },
+      { "text": "万钧 18", "attack": 18, "block": 0 }
+    ]
+  }
+]
